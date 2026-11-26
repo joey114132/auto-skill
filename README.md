@@ -61,8 +61,8 @@ claude plugin install auto-skill@auto-skill
 ```
 
 Restart Claude Code or run `/reload-plugins` afterwards. The scanner needs Python 3.9 or newer and nothing else.
-It uses `grep` when it is on the PATH, which is much faster on large histories, and falls back to plain Python
-when it is not. It was written and tested on Linux, including Python 3.9 and a non-UTF-8 locale; the CI workflow also runs the
+On Linux and macOS it uses `grep` when it is on the PATH, which is much faster on large histories; on Windows,
+or without grep, it reads the files in plain Python. It was written and tested on Linux, including Python 3.9 and a non-UTF-8 locale; the CI workflow also runs the
 tests on macOS and Windows.
 
 To use it without the plugin system, copy `skills/auto-skill` into `~/.claude/skills/`.

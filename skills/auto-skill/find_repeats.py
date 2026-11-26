@@ -66,7 +66,8 @@ def grams(t):
 
 def human_lines(files):
     """Lines that carry the human marker. grep when available (much faster on gigabytes), else plain Python."""
-    if shutil.which("grep"):
+    # not on Windows: Git's MSYS grep re-parses the escaped quotes in MARK and matches nothing
+    if os.name != "nt" and shutil.which("grep"):
         for i in range(0, len(files), 200):
             # -a: one stray byte must not turn a transcript into "binary file matches"; utf-8 whatever the locale says
             out = subprocess.run(["grep", "-a", "-h", "-F", MARK, *files[i:i + 200]],
