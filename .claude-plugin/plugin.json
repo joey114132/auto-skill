@@ -1,0 +1,13 @@
+{
+  "name": "auto-skill",
+  "displayName": "Auto Skill",
+  "version": "0.1.0",
+  "description": "Finds the multi-step requests you keep typing into Claude Code across sessions and turns each into a skill, checking existing skills first. Ships a read-only transcript scanner that drops secrets and pastes.",
+  "author": {
+    "name": "joey114132"
+  },
+  "homepage": "https://github.com/joey114132/auto-skill",
+  "repository": "https://github.com/joey114132/auto-skill",
+  "license": "MIT",
+  "keywords": ["skills", "automation", "workflow", "transcripts", "claude-code"]
+}

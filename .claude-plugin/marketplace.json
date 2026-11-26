@@ -1,0 +1,15 @@
+{
+  "name": "auto-skill",
+  "description": "Auto Skill for Claude Code: requests you repeat across sessions become skills.",
+  "owner": {
+    "name": "joey114132"
+  },
+  "plugins": [
+    {
+      "name": "auto-skill",
+      "source": "./",
+      "description": "Finds requests you typed in more than one session on more than one day and turns each into a skill, after checking existing skills.",
+      "category": "productivity"
+    }
+  ]
+}
