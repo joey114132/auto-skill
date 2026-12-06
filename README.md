@@ -11,13 +11,13 @@ later, in a new session, you explain the same steps again. Nothing carried over,
 in an old conversation.
 
 auto-skill keeps the procedure. It acts when you say "every time" or "make this a skill", when you repeat a multi-step
-request from an earlier session, or when a task that just finished is one you will clearly want again. It first checks
-whether a skill already covers the task. If none does, it scans your local Claude Code history for the same request,
-reads one matching transcript for the steps and your corrections, writes a skill, and tells you in one line. The next
+request from an earlier session, or after you finish a task you expect to repeat. It first checks
+whether a skill already covers the task. If none does, it scans your local Claude Code history for the same request.
+If it finds a matching past request, Claude reads one transcript for the steps and your corrections. Then it writes a skill and tells you in one line. The next
 time you ask, the skill fires on your own words.
 
 To try it, install it ([Install](#install)), ask for the same multi-step task in two sessions, then say "make this a skill".
-If it saves you a re-explanation, a star helps other people find it.
+Star this repo if you found it useful.
 
 ## What is in it
 
